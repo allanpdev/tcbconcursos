@@ -6,9 +6,9 @@ export default function Product(){
     <section id="product" className="section_observer">
       <div id='product-container'>
         <div id="product-intro">
-          <img src="/images/im.png" width="160" alt=""/>
-            <h3>O preparatório completo para acelerar sua aprovação</h3>
-            <p>O material reúne as disciplinas mais exigidas no concurso, ajudando você a estudar de forma estratégica e direcionada para a prova.</p>
+            <h3>Como se preparar pra prova?</h3>
+            <p>Distribua os estudos entre as disciplinas, acompanhe o conteúdo programático e combine leitura teórica, resolução de questões e revisão dos assuntos estudados
+    </p>
         </div>
         <div id="product-summary">
           <div className="product-summary-item">
@@ -41,6 +41,8 @@ export default function Product(){
             <span>Conhecimentos Específicos</span>
           </div>
         </div>
+    
+        <img src="/images/im.png" width="160" alt=""/>
 
         <Button text="Conferir material" icon="/icons/fa-arrow-right.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="blue-outline"/>
       </div>
