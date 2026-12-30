@@ -7,8 +7,8 @@ export default function Hero(){
 			<div id="hero-container">
 				<div id="hero-content">
 					<img aria-hidden src="/images/apostila.webp" alt="File icon" width="180" height="180" fetchPriority='high'/>
-					<h1>Apostila Preparatória Concurso INSS: Técnico do Seguro Social</h1>
-					<p>Tenha acesso a um material objetivo com as principais questões cobradas no concurso, conteúdos organizados por disciplinas e exercícios comentados para ajudar na fixação do conteúdo.</p>
+					<h1>Apostila Preparatória INSS: Técnico do Seguro Social</h1>
+					<p>Tenha acesso a um material objetivo com as principais questões cobradas no concurso e exercícios comentados para ajudar na fixação do conteúdo.</p>
 				</div>
 
 				<div id="hero-price">
@@ -17,7 +17,7 @@ export default function Hero(){
 				</div>
 
 				<div id='hero-cta'>
-					<Button text="Garantir apostila" icon="/icons/fa-arrow-right.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="darkblue-outline"/>
+					<Button text="Adquirir apostila" icon="/icons/fa-arrow-right.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="darkblue-outline"/>
 
 					<small>⚠️ Atenção! O edital irá sair em breve</small>
 				</div>
