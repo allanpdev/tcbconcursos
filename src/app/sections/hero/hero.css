@@ -33,10 +33,10 @@
 
 #hero-content > h1 {
   font-weight: 600;
-  font-size: 22px;
+  font-size: 20px;
   margin: 12px 0 16px 0;
   line-height: 28px;
-  text-transform: uppercase;
+  text-transform: uppercase !important;
 }
 
 #hero-content > p {
