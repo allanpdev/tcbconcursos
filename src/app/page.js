@@ -18,7 +18,6 @@ export default function Home() {
       <About/>
     <Product/>
       <Reviews/>
-    <Preparation/>
       <Guarantee/>
       <Offer/>
       <FAQ/>
