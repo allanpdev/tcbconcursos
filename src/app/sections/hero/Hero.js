@@ -7,7 +7,7 @@ export default function Hero(){
 			<div id="hero-container">
 				<div id="hero-content">
 					<img aria-hidden src="/images/apostila.webp" alt="File icon" width="180" height="180" fetchPriority='high'/>
-					<h1>Apostila Concurso INSS 2027: </br> Conquiste sua vaga como Técnico </br> do Seguro Social</h1>
+					<h1>Apostila Concurso INSS 2027: <br/> Conquiste sua vaga como Técnico <br/> do Seguro Social</h1>
 					<p>Prepare-se para o concurso do INSS com um material completo e atualizado, com foco nas questões mais cobradas do concurso e exercícios práticos para fixação do conteúdo.</p>
 				</div>
 
