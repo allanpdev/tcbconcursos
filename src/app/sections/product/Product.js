@@ -6,7 +6,8 @@ export default function Product(){
     <section id="product" className="section_observer">
       <div id='product-container'>
         <div id="product-intro">
-            <h3>Como se preparar pra prova?</h3>
+            <h3>Conteúdo da apostila</h3>
+            <img src="/images/im.png" width="160" alt=""/>
             <p>Distribua os estudos entre as disciplinas, acompanhe o conteúdo programático e combine leitura teórica, resolução de questões e revisão dos assuntos estudados
     </p>
         </div>
@@ -41,8 +42,6 @@ export default function Product(){
             <span>Conhecimentos Específicos</span>
           </div>
         </div>
-    
-        <img src="/images/im.png" width="160" alt=""/>
 
         <Button text="Conferir material" icon="/icons/fa-arrow-right.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="blue-outline"/>
       </div>
