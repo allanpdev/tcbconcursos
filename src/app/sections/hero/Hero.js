@@ -7,7 +7,7 @@ export default function Hero(){
 			<div id="hero-container">
 				<div id="hero-content">
 					<img aria-hidden src="/images/apostila.webp" alt="File icon" width="180" height="180" fetchPriority='high'/>
-					<h1>Apostila Preparatória Concurso INSS 2026</h1>
+					<h1>Apostila Preparatória Concurso INSS: Técnico do Seguro Social</h1>
 					<p>Tenha acesso a um material objetivo com as principais questões cobradas no concurso, conteúdos organizados por disciplinas e exercícios comentados para ajudar na fixação do conteúdo.</p>
 				</div>
 
