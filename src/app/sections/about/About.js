@@ -5,7 +5,7 @@ export default function About(){
     <section id="about" className="section_observer">
       <div id="about-container">
         <div id="about-text">
-          <span>Após o INSS confirmar o déficit de servidores no órgão, o pedido de um novo concurso foi encaminhado para o Ministério da Gestão e Inovação (MGI), e a expectativa é que o edital seja publicado ainda em 2026.</span>
+          <span>Aprenda também resolvendo questões. Utilize os exercícios comentados para compreender os conteúdos e identificar os pontos que precisam de mais atenção.</span>
         </div>
 
         <h2 id="about-title">Informações do concurso</h2>
