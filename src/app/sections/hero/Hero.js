@@ -19,7 +19,7 @@ export default function Hero(){
 				<div id='hero-cta'>
 					<Button text="Adquirir Material" icon="/icons/fa-arrow-right.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="darkblue-outline"/>
 
-					<small>📱 Download liberado imediatamente</small>
+					<small>📱 Receba um PDF bônus</small>
 				</div>
 			</div>
 		</main>
