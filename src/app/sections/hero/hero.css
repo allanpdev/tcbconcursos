@@ -33,17 +33,17 @@
 
 #hero-content > h1 {
   font-weight: 600;
-  font-size: 19px;
+  font-size: 18px;
   margin: 12px 0 16px 0;
   text-transform: capitalize;
-  line-height: 28px;
+  line-height: 30px;
 }
 
 #hero-content > p {
   font-weight: 400;
   font-size: 17px;
   line-height: 27px;
-  color: #e7e7e7;
+  color: #fff;
 }
 
 #hero-price {
