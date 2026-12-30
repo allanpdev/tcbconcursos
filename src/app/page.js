@@ -16,9 +16,9 @@ export default function Home() {
       <Header/>
       <Hero/>
       <About/>
-      <Preparation/>
+    <Product/>
       <Reviews/>
-      <Product/>
+    <Preparation/>
       <Guarantee/>
       <Offer/>
       <FAQ/>
