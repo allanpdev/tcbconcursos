@@ -5,7 +5,7 @@ export default function About(){
     <section id="about" className="section_observer">
       <div id="about-container">
         <div id="about-text">
-          <span>Aprenda também resolvendo questões. Utilize os exercícios comentados para compreender os conteúdos e identificar os pontos que precisam de mais atenção.</span>
+          <span>Receba o PDF imediatamente por email, acompanhado de 1.500 exercícios comentados para ajudar na fixação do conteúdo.</span>
         </div>
 
         <h2 id="about-title">Informações do concurso</h2>
