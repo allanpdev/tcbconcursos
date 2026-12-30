@@ -7,17 +7,17 @@ export default function Hero(){
 			<div id="hero-container">
 				<div id="hero-content">
 					<img aria-hidden src="/images/apostila.webp" alt="File icon" width="180" height="180" fetchPriority='high'/>
-					<h1>Apostila Preparatória INSS: Técnico do Seguro Social</h1>
+					<h1>Apostila Preparatória Concurso Técnico do Seguro Social</h1>
 					<p>Tenha acesso a um material objetivo com as principais questões cobradas no concurso e exercícios comentados para ajudar na fixação do conteúdo.</p>
 				</div>
 
 				<div id="hero-price">
-					<span>De <s>R$34,90</s> por:</span>
+					<span>De <s>R$79,90</s> por:</span>
 					<strong>R$ 19,90</strong>
 				</div>
 
 				<div id='hero-cta'>
-					<Button text="Adquirir apostila" icon="/icons/fa-arrow-right.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="darkblue-outline"/>
+					<Button text="Versão digital" icon="/icons/fa-arrow-right.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="darkblue-outline"/>
 
 					<small>📖 Mais prática,  menos dúvidas</small>
 				</div>
