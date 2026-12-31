@@ -13,11 +13,11 @@ export default function Hero(){
 
 				<div id="hero-price">
 					<span>De <s>R$79,90</s> por:</span>
-					<strong>R$ 19,90</strong>
+					<strong>R$ 29,90</strong>
 				</div>
 
 				<div id='hero-cta'>
-					<Button text="Adquirir Material" icon="/icons/fa-arrow-right.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="darkblue-outline"/>
+					<Button text="Comprar Versão Digital" icon="/icons/fa-arrow-right.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="darkblue-outline"/>
 
 					<small>📱 Acesso imediato por email</small>
 				</div>
