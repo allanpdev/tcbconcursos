@@ -8,8 +8,7 @@ export default function Hero(){
 				<div id="hero-content">
 					<img aria-hidden src="/images/apostila.webp" alt="File icon" width="210" height="210" fetchPriority='high'/>
 					<h1>Apostila Concurso INSS 2027 |<br/> Conquiste sua vaga como Técnico <br/> do Seguro Social</h1>
-					<p>Prepare-se para o concurso do INSS com um material completo e atualizado, com foco nas questões mais cobradas do concurso e nos principais assuntos de cada disciplina
-		</p>
+					<p>Prepare-se para o concurso do INSS com um material completo e atualizado, com foco nas questões mais cobradas do concurso e nos principais assuntos de cada disciplina. </p>
 				</div>
 
 				<div id="hero-price">
@@ -18,9 +17,9 @@ export default function Hero(){
 				</div>
 
 				<div id='hero-cta'>
-					<Button text="Adquirir Apostila" icon="/icons/fa-bag.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="darkblue-outline"/>
+					<Button text="Comprar Material" icon="/icons/fa-bag.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="darkblue-outline"/>
 
-					<small>📱 Arquivo em PDF, receba por email</small>
+					<small>📱 Acesso digital, material em formato PDF</small>
 				</div>
 			</div>
 		</main>
