@@ -22,7 +22,7 @@ export default function About(){
             <span>1.500 questões de concursos anteriores com gabaritos e comentários explicativos.</span>
           </div>
           <div className="about-box">
-            <img src="/icons/dicas.png" width="32" height="32" alt='Ícone ilustrativo'/>
+            <img src="/icons/dicas.png" width="42" height="auto" alt='Ícone ilustrativo'/>
             <h3>Dicas de preparação</h3>
             <span>Como organizar sua rotina de estudos, distribuir as disciplinas e se programar para prova.</span>
           </div>
