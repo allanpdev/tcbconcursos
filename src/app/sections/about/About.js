@@ -5,7 +5,7 @@ export default function About(){
     <section id="about" className="section_observer">
       <div id="about-container">
         <div id="about-text">
-          <span>Acesse sua apostila em formato PDF e receba um arquivo bônus com questoes gabaritadas pelo CEBRASPE.</span>
+          <span>O trabalho do Técnico do Seguro Social está diretamente relacionado à prestação dos serviços previdenciários à população. Entre suas atribuições estão atividades de orientação aos segurados, análise de informações e execução de procedimentos administrativos relacionados aos direitos previdenciários.</span>
         </div>
 
         <h2 id="about-title">O que você irá receber</h2>
