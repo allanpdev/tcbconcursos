@@ -20,6 +20,7 @@ export default function Home() {
       <Reviews/>
       <Preparation/>
       <Guarantee/>
+      <Offer/>
       <FAQ/>
       <Footer/>
     </div>
