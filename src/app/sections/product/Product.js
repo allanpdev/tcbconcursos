@@ -8,8 +8,7 @@ export default function Product(){
         <div id="product-intro">
             <img src="/images/im.png" width="160" alt=""/>
             <h3>Conteúdo da apostila</h3>
-            <p>Distribua os estudos entre as disciplinas, acompanhe o conteúdo programático e combine leitura teórica, resolução de questões e revisão dos assuntos estudados
-    </p>
+            <p>O estudo para Técnico do Seguro Social exige conhecimentos em diferentes disciplinas. Organizar os conteúdos, acompanhar o próprio progresso e resolver questões são etapas importantes para desenvolver o domínio dos assuntos cobrados na prova.</p>
         </div>
         <div id="product-summary">
           <div className="product-summary-item">
@@ -43,7 +42,7 @@ export default function Product(){
           </div>
         </div>
 
-        <Button text="Conferir material" icon="/icons/fa-arrow-right.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="blue-outline"/>
+        <Button text="Quero saber mais" icon="/icons/fa-arrow-right.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="blue-outline"/>
       </div>
     </section>
   )
