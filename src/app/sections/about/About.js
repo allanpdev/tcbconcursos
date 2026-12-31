@@ -5,7 +5,7 @@ export default function About(){
     <section id="about" className="section_observer">
       <div id="about-container">
         <div id="about-text">
-          <span>Receba o PDF imediatamente por email, acompanhado de 1.500 exercícios comentados para ajudar na fixação do conteúdo.</span>
+          <span>Garanta sua apostila até 03/01 e receba um PDF bônus com 1.500 questões gabaritadas pela CEBRASPE</span>
         </div>
 
         <h2 id="about-title">Informações do concurso</h2>
