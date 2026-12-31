@@ -36,18 +36,18 @@
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  padding: 24px 12px;
+  padding: 24px 19px;
 }
 .about-box > h3{
   color: #fff;
-  font-weight: 700;
-  font-size: 19px;
+  font-weight: 600;
+  font-size: 18px;
   margin: 11px 0 9px 0;
   text-align: center;
 }
 .about-box > span{
   color: #dedede;
-  font-size: 17px;
+  font-size: 16px;
   text-align: center;
   font-weight: 400;
 }
