@@ -17,9 +17,9 @@ export default function Hero(){
 				</div>
 
 				<div id='hero-cta'>
-					<Button text="Comprar Material" icon="/icons/fa-book.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="darkblue-outline"/>
+					<Button text="Adquira o Material" icon="/icons/fa-book.svg" variant="style1" link="https://chk.eduzz.com/G92KY83XWE" outline="darkblue-outline"/>
 
-					<small>📱 Acesso ao PDF por email</small>
+					<small>🔒 Compra 100% segura</small>
 				</div>
 			</div>
 		</main>
