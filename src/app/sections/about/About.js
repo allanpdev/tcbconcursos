@@ -5,26 +5,26 @@ export default function About(){
     <section id="about" className="section_observer">
       <div id="about-container">
         <div id="about-text">
-          <span>Garanta sua apostila até 03/01 e receba um PDF bônus com 1.500 questões gabaritadas pela CEBRASPE</span>
+          <span>Acesse sua apostila em formato PDF e receba um arquivo bônus com questoes gabaritadas pelo CEBRASPE.</span>
         </div>
 
-        <h2 id="about-title">Informações do concurso</h2>
+        <h2 id="about-title">O que você irá receber</h2>
 
         <div id="about-box-container">
           <div className="about-box">
             <img src="/icons/info-salario.webp" width="50" height="32" alt='Ícone ilustrativo'/>
-            <h3>Salário inicial</h3>
-            <span>R$ 6.596,09</span>
+            <h3>Apostila de estudos</h3>
+            <span>Download liberado imediatamente após o pagamento</span>
           </div>
           <div className="about-box">
             <img src="/icons/info-exigencia.webp" width="32" height="32" alt='Ícone ilustrativo'/>
-            <h3>Escolaridade</h3>
-            <span>Nível Médio</span>
+            <h3>PDF Bônus</h3>
+            <span>1.500 questões gabaritadas com comentarios e respostas</span>
           </div>
           <div className="about-box">
             <img src="/icons/info-previsao.webp" width="32" height="32" alt='Ícone ilustrativo'/>
-            <h3>Previsão de edital</h3>
-            <span>09/2026</span>
+            <h3>Guia de estudos</h3>
+            <span>Guia completo</span>
           </div>
         </div>
       </div>
