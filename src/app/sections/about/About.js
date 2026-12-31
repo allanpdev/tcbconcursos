@@ -14,17 +14,17 @@ export default function About(){
           <div className="about-box">
             <img src="/icons/offer-apostila.svg" width="50" alt='Ícone ilustrativo'/>
             <h3>Apostila de estudos</h3>
-            <span>Download liberado imediatamente após o pagamento</span>
+            <span>Material em PDF para acessar de qualquer dispositivo e estudar onde estiver.</span>
           </div>
           <div className="about-box">
             <img src="/icons/offer-gabarito.svg" width="32" alt='Ícone ilustrativo'/>
             <h3>PDF Bônus</h3>
-            <span>1.500 questões gabaritadas com comentarios e respostas</span>
+            <span>1.500 questões de concursos anteriores com gabaritos e comentários explicativos</span>
           </div>
           <div className="about-box">
             <img src="/icons/info-exigencia.webp" width="32" height="32" alt='Ícone ilustrativo'/>
-            <h3>Guia de estudos</h3>
-            <span>Guia completo</span>
+            <h3>Dicas de preparação</h3>
+            <span>Como organizar sua rotina de estudos, distribuir as disciplinas e se programar</span>
           </div>
         </div>
       </div>
