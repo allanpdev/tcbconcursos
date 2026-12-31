@@ -11,6 +11,7 @@
 	position: relative;
 	gap: 40px;
 	font-family: 'Nunito';
+	display: none;
 }
 #offer-container > h3{
 	font-size: 19px;
