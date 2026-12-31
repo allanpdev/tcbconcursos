@@ -39,7 +39,7 @@
   padding: 24px 12px;
 }
 .about-box > h3{
-  color: var(--destaque-secundario);
+  color: #fff;
   font-weight: 700;
   font-size: 19px;
   margin: 11px 0 9px 0;
