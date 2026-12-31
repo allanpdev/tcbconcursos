@@ -6,8 +6,8 @@ export default function Product(){
     <section id="product" className="section_observer">
       <div id='product-container'>
         <div id="product-intro">
-            <h3>Conteúdo da apostila</h3>
             <img src="/images/im.png" width="160" alt=""/>
+            <h3>Conteúdo da apostila</h3>
             <p>Distribua os estudos entre as disciplinas, acompanhe o conteúdo programático e combine leitura teórica, resolução de questões e revisão dos assuntos estudados
     </p>
         </div>
