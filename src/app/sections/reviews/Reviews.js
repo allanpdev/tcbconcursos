@@ -4,8 +4,8 @@ export default function Reviews(){
     return(
       <section id="reviews" className="section_observer">
         <div id="reviews-container">
-          <h2>Você pode ser o <br/>próximo aprovado</h2>
-          <p>A diferença entre quem apenas deseja a vaga e quem conquista a aprovação está na decisão de começar antes da maioria.</p>
+          <h2>Experiências de<br/>quem já começou</h2>
+          <p>Confira alguns relatos de estudantes que já estão utilizando o material e conheça suas opiniões sobre a apostila. </p>
 
           <div id="reviews-slider">
             <button id='previous' className="analytics_click">
