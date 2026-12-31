@@ -12,17 +12,17 @@ export default function About(){
 
         <div id="about-box-container">
           <div className="about-box">
-            <img src="/icons/info-salario.webp" width="50" height="32" alt='Ícone ilustrativo'/>
+            <img src="/icons/offer-apostila.svg" width="50" alt='Ícone ilustrativo'/>
             <h3>Apostila de estudos</h3>
             <span>Download liberado imediatamente após o pagamento</span>
           </div>
           <div className="about-box">
-            <img src="/icons/info-exigencia.webp" width="32" height="32" alt='Ícone ilustrativo'/>
+            <img src="/icons/offer-gabarito.svg" width="32" alt='Ícone ilustrativo'/>
             <h3>PDF Bônus</h3>
             <span>1.500 questões gabaritadas com comentarios e respostas</span>
           </div>
           <div className="about-box">
-            <img src="/icons/info-previsao.webp" width="32" height="32" alt='Ícone ilustrativo'/>
+            <img src="/icons/info-exigencia.webp" width="32" height="32" alt='Ícone ilustrativo'/>
             <h3>Guia de estudos</h3>
             <span>Guia completo</span>
           </div>
